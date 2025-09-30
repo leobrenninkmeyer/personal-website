@@ -1,19 +1,255 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
-    <title>Laeka's Personal Website</title>
-    <!-- make sure this path matches where style.css is -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laeka Brenninkmeyer - Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="src/style.css">
   </head>
   <body>
-    <h1>Welcome to My Website</h1>
-    <p>Hi Mom! Look, I've learned to code! This is my website.</p>
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <a href="#home">Laeka</a>
+      </div>
+      <ul class="nav-menu">
+        <li class="nav-item">
+          <a href="#home" class="nav-link active">Home</a>
+        </li>
+        <li class="nav-item">
+          <a href="#experience" class="nav-link">Experience</a>
+        </li>
+        <li class="nav-item">
+          <a href="#contact" class="nav-link">Contact</a>
+        </li>
+      </ul>
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+        <span class="theme-icon">🌙</span>
+      </button>
+    </div>
+  </nav>
 
-    <!-- Profile photo -->
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-container">
+      <div class="hero-content">
+        <h1 class="hero-title">
+          Founding AE at Reforge & <span class="gradient-text">Product-Led Sales Expert</span>
+        </h1>
+        <p class="hero-subtitle">
+          Built Reforge's GTM motion from the ground up. Consistently beat $1M quarterly quotas by turning product signals into expansion wins through consultative, product-fluent sales.
+        </p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" onclick="scrollToSection('contact')">
+            Get in Touch
+          </button>
+          <button class="btn btn-secondary" onclick="scrollToSection('experience')">
+            View Experience
+          </button>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="profile-card">
     <img src="images/IMG_0352.JPG" alt="Photo of Laeka" class="profile-pic">
+          <div class="profile-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <!-- Button -->
-    <button onclick="sayHello()">Click Me</button>
+  <!-- Experience Section -->
+  <section id="experience" class="section">
+    <div class="container">
+      <h2 class="section-title">Experience</h2>
+      <div class="experience-layout">
+        <div class="experience-content">
+          <div class="timeline">
+            <div class="timeline-item" data-image-group="reforge">
+              <div class="timeline-card">
+                <div class="timeline-header">
+                  <h3>GTM | Reforge</h3>
+                  <span class="timeline-date">May 2022 - Present</span>
+                </div>
+                <p class="timeline-company">Reforge · Full-time · 3 yrs 5 mos</p>
+                <div class="timeline-achievements">
+                  <h4>Performance Metrics</h4>
+                  <ul>
+                    <li><strong>Quota Performance:</strong> Q4 2024: 108% → Q1 2025: 99% → Q2 2025: 101%</li>
+                    <li><strong>ASP:</strong> $13K average deal size</li>
+                    <li><strong>Pipeline:</strong> Managing 30 new deals + 90 renewals simultaneously</li>
+                    <li><strong>Wins:</strong> 30 renewals + 35 new deals closed</li>
+                  </ul>
+                  
+                  <h4>Key Achievements</h4>
+                  <ul>
+                    <li>Reforge's first sales hire, helping grow B2B business from &lt;$1M to $XXM ARR in 3 years</li>
+                    <li>Organized Reforge's first exec dinners in Boston and NYC, generating $250K+ pipeline</li>
+                    <li>Stepped in as CSM for starter tier, improving retention from sub-30% through automation and playbooks</li>
+                    <li>Built customer-centric processes and documented best practices for team scaling</li>
+                  </ul>
+                </div>
+                <div class="timeline-tags">
+                  <span class="tag">B2B Sales</span>
+                  <span class="tag">Customer Success</span>
+                  <span class="tag">Revenue Growth</span>
+                  <span class="tag">Relationship Building</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="timeline-item" data-image-group="appcues">
+              <div class="timeline-card">
+                <div class="timeline-header">
+                  <h3>Senior Account Executive - Appcues</h3>
+                  <span class="timeline-date">Dec 2020 - Mar 2022</span>
+                </div>
+                <p class="timeline-company">Appcues · Full-time · 1 yr 4 mos</p>
+                <p class="timeline-location">Boston, Massachusetts, United States</p>
+                <div class="timeline-achievements">
+                  <h4>Performance</h4>
+                  <ul>
+                    <li>#1 Sales Performer on Commercial Team: 2020, 2021</li>
+                    <li>#2 Overall Sales Performer: 2020, 2021</li>
+                  </ul>
+                  
+                  <h4>Company Impact</h4>
+                  <p>Appcues helps product teams increase revenue, improve customer retention, and reduce 1:1 human support through in-product user experiences. Trusted by growth-minded, product-led innovators like Pearson, Freshworks, and Amplitude.</p>
+
+                  <h4>Culture Carrier & Team Collaboration</h4>
+                  <p>Consistently and proactively cared for our team and culture. Made a point of seeking out new relationships and making people feel welcome. Regularly asked good, tough questions at All Hands, which was incredibly valuable for the organization.</p>
+                </div>
+                <div class="timeline-tags">
+                  <span class="tag">Account Management</span>
+                  <span class="tag">Relationship Building</span>
+                  <span class="tag">Product-Led Growth</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-card">
+                <div class="timeline-header">
+                  <h3>Account Executive - Appcues</h3>
+                  <span class="timeline-date">Apr 2019 - Dec 2020</span>
+                </div>
+                <p class="timeline-company">Appcues · Full-time · 1 yr 9 mos</p>
+                <p class="timeline-location">Boston, Massachusetts</p>
+                <div class="timeline-tags">
+                  <span class="tag">Sales Development</span>
+                  <span class="tag">Relationship Building</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-card">
+                <div class="timeline-header">
+                  <h3>Business Development Representative - Appcues</h3>
+                  <span class="timeline-date">Jun 2018 - Mar 2019</span>
+                </div>
+                <p class="timeline-company">Appcues · Full-time · 10 mos</p>
+                <p class="timeline-location">Greater Boston</p>
+                <div class="timeline-tags">
+                  <span class="tag">Business Development</span>
+                  <span class="tag">Relationship Building</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="experience-images">
+          <div class="image-gallery" id="reforge-gallery">
+            <h3>Executive Dinner Series</h3>
+            <div class="gallery-item">
+              <img src="images/nyc dinner.jpg" alt="Reforge World Tour NYC Dinner" class="gallery-img">
+              <div class="gallery-caption">
+                <h5>NYC World Tour Dinner</h5>
+                <p>20+ product leaders discussing AI implementation and team challenges</p>
+              </div>
+            </div>
+            <div class="gallery-item">
+              <img src="images/boston dinner.jpg" alt="Reforge Dinner at Yvonne's Boston" class="gallery-img">
+              <div class="gallery-caption">
+                <h5>Boston Product Leaders Dinner</h5>
+                <p>Intimate networking at Yvonne's, fostering strategic partnerships</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="image-gallery" id="appcues-gallery">
+            <h3>Team Culture & Collaboration</h3>
+            <div class="gallery-item">
+              <img src="images/appcuesculture.jpg" alt="Appcues Team Culture" class="gallery-img">
+              <div class="gallery-caption">
+                <h5>Team Culture</h5>
+                <p>Building inclusive and welcoming team environments</p>
+              </div>
+            </div>
+            <div class="gallery-item">
+              <img src="images/appcues culture 2.jpg" alt="Appcues Culture Building" class="gallery-img">
+              <div class="gallery-caption">
+                <h5>Culture Building</h5>
+                <p>Creating meaningful connections and fostering team growth</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title">Let's Connect</h2>
+      <div class="contact-content">
+        <div class="contact-info">
+          <h3>Get in Touch</h3>
+          <p>I'm always excited to discuss new opportunities, interesting projects, or just chat about soccer and tech!</p>
+          <div class="contact-links">
+            <a href="mailto:laekabrenninkmeyer@gmail.com" class="contact-link">
+              <span class="contact-icon">📧</span>
+              laekabrenninkmeyer@gmail.com
+            </a>
+            <a href="https://linkedin.com/in/laeka" class="contact-link">
+              <span class="contact-icon">💼</span>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+        <form class="contact-form">
+          <div class="form-group">
+            <input type="text" id="name" name="name" placeholder="Your Name" required>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" name="email" placeholder="Your Email" required>
+          </div>
+          <div class="form-group">
+            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>Built with ❤️ by Laeka</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
 
     <script src="src/app.js"></script>
   </body>
